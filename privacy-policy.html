@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Echo – Privacy Policy</title>
+  <title>Echo: Privacy Policy</title>
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -24,10 +24,10 @@
 </head>
 <body>
 
-<h1>Privacy Policy — Echo: Voice Diary</h1>
-<p class="meta">Last updated: 12 May 2026 &nbsp;·&nbsp; Developer: Klaus Siebeneicher, Vienna, Austria</p>
+<h1>Privacy Policy for Echo: Voice Diary</h1>
+<p class="meta">Last updated: 23 December 2026 &nbsp;·&nbsp; Developer: Klaus Siebeneicher, Vienna, Austria</p>
 
-<p>This privacy policy explains how the "Echo: Voice Diary" app ("the App") handles your data. Echo: Voice Diary is a personal voice diary app for iOS. We take data protection seriously and have designed the App to process as little data as possible.</p>
+<p>This privacy policy explains how the "Echo: Voice Diary" app ("the App") handles your data. Echo: Voice Diary is a personal voice diary app for iOS, iPadOS and Android. We take data protection seriously and have designed the App to process as little data as possible.</p>
 
 <h2>1. Who is responsible (Controller)</h2>
 
@@ -44,12 +44,28 @@
 
 <p><strong>2.1 Voice recordings</strong></p>
 <p>The App records audio via your device's microphone when you choose to create a diary entry. Recordings are saved locally in the App's private storage on your device. They are not transmitted to us or any third party.</p>
+<p>Unless you turn transcription off, the App converts your recordings to text on your device. The text is stored there together with the recording and is not transmitted to us or any third party.</p>
 
 <p><strong>2.2 App settings and preferences</strong></p>
-<p>Settings such as your display name, theme preferences, and onboarding status are stored locally using the device's AsyncStorage. This data never leaves your device.</p>
+<p>Settings such as your display name, theme preferences, and onboarding status are stored locally using the device's AsyncStorage. This data never leaves your device, except in a backup (see 2.5).</p>
 
 <p><strong>2.3 Microphone permission</strong></p>
-<p>The App requests access to your device's microphone solely for the purpose of recording diary entries. Without this permission the core function of the App is not available. You can revoke this permission at any time in your iOS system settings.</p>
+<p>The App requests access to your device's microphone solely for the purpose of recording diary entries. Without this permission the core function of the App is not available. You can revoke this permission at any time in your device's system settings.</p>
+
+<p><strong>2.4 Speech model download</strong></p>
+<p>Transcription is on by default and needs a speech model. The App downloads it once from Hugging Face (Hugging Face, Inc., USA) when you first use the App, and again if you change the quality. In the process, Hugging Face receives your IP address and technical connection data, but no recordings, texts or other content. See the <a href="https://huggingface.co/privacy" target="_blank" rel="noopener">Hugging Face privacy policy</a>.</p>
+
+<p><strong>2.5 Backups</strong></p>
+<p>You can save your diary as a ZIP file. You decide where this file is stored. It is not encrypted, so keep it in a place only you can access. If your device's own backup is turned on (for example iCloud Backup), or if you move to a new device with the transfer of your operating system, the App's data may be part of it under the terms of that provider.</p>
+
+<p><strong>2.6 PIN and biometrics</strong></p>
+<p>If you set a PIN, only a hash of it is stored in your device's secure storage. Face ID, Touch ID and fingerprint checks are done by the operating system. The App only learns whether they succeeded.</p>
+
+<p><strong>2.7 Notifications</strong></p>
+<p>Reminders are scheduled on your device. No push server is involved.</p>
+
+<p><strong>2.8 Ratings</strong></p>
+<p>The App may occasionally show the rating dialog of the App Store or Google Play. The dialog belongs to Apple or Google. What you enter there goes directly to them under their terms, and the App does not learn whether or how you rated. To choose a suitable moment, the App stores on your device on which days you recorded something.</p>
 
 <h2>3. Data we do not collect</h2>
 
@@ -65,7 +81,7 @@
 
 <h2>4. Data processed by third parties (Apple &amp; Google)</h2>
 
-<p>The App is distributed through the Apple App Store and Google Play Store. Apple and Google may independently collect certain technical and diagnostic data as part of operating their respective platforms — for example, crash logs and aggregate usage statistics. This data is processed under their own privacy policies. We do not receive or control this data.</p>
+<p>The App is distributed through the Apple App Store and Google Play Store. Apple and Google may independently collect certain technical and diagnostic data as part of operating their respective platforms, for example crash logs and aggregate usage statistics. This data is processed under their own privacy policies. We do not receive or control this data.</p>
 <ul>
   <li>Apple Privacy Policy: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a></li>
   <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
@@ -79,15 +95,15 @@
 
 <h2>6. Data retention and deletion</h2>
 
-<p>All data (recordings, settings) is stored on your device for as long as the App is installed. You can delete individual recordings within the App at any time. Uninstalling the App removes all locally stored data from your device.</p>
+<p>All data (recordings, settings) is stored on your device for as long as the App is installed. You can delete individual recordings within the App at any time. Uninstalling the App removes all data the App stores on your device. A backup file you saved elsewhere is not deleted.</p>
 
 <h2>7. Your rights under the GDPR / DSGVO</h2>
 
 <p>As a data subject within the EU, you have the following rights under the GDPR:</p>
 <ul>
-  <li><strong>Right of access</strong> (Art. 15 GDPR) — You can request information about the data we process about you.</li>
-  <li><strong>Right to rectification</strong> (Art. 16 GDPR) — You can request correction of inaccurate data.</li>
-  <li><strong>Right to erasure</strong> (Art. 17 GDPR) — You can request deletion of your data, to the extent it is within our control. Since all data resides on your device, you can delete it directly at any time.</li>
+  <li><strong>Right of access</strong> (Art. 15 GDPR): You can request information about the data we process about you.</li>
+  <li><strong>Right to rectification</strong> (Art. 16 GDPR): You can request correction of inaccurate data.</li>
+  <li><strong>Right to erasure</strong> (Art. 17 GDPR): You can request deletion of your data, to the extent it is within our control. Since all data resides on your device, you can delete it directly at any time.</li>
   <li><strong>Right to restriction of processing</strong> (Art. 18 GDPR)</li>
   <li><strong>Right to data portability</strong> (Art. 20 GDPR)</li>
   <li><strong>Right to object</strong> (Art. 21 GDPR)</li>
@@ -99,9 +115,9 @@
 
 <h2>8. Changes to this policy</h2>
 
-<p>We may update this privacy policy from time to time to reflect changes in the App or legal requirements. The current version is always accessible via the link provided in the App Store listing. We recommend reviewing this policy periodically.</p>
+<p>We may update this privacy policy from time to time to reflect changes in the App or legal requirements. The current version is always accessible via the link provided in the App Store and Google Play listings. We recommend reviewing this policy periodically.</p>
 
-<h2>10. Contact</h2>
+<h2>9. Contact</h2>
 
 <p>If you have any questions or concerns about this privacy policy or the handling of your data, please contact:</p>
 <p>
